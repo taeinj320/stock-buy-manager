@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-10-26T08:13:13.024Z",
+  "updatedAt": "2026-11-02T10:13:17.281Z",
   "source": "data.go.kr",
-  "count": 2715,
+  "count": 2720,
   "items": [
     {
       "code": "900110",
@@ -1717,6 +1717,13 @@
       "market": "KOSPI",
       "yahooSymbol": "005380.KS",
       "chosung": "ㅎㄷㅊ"
+    },
+    {
+      "code": "000530",
+      "name": "티앤이코리아",
+      "market": "OTHER",
+      "yahooSymbol": "000530.KS",
+      "chosung": "ㅌㅇㅇㅋㄹㅇ"
     },
     {
       "code": "005420",
@@ -3994,6 +4001,13 @@
       "chosung": "ㅇㅅㅇㄴㅎㄱ"
     },
     {
+      "code": "002050",
+      "name": "에스케이증권제14호기업인수목적",
+      "market": "OTHER",
+      "yahooSymbol": "002050.KS",
+      "chosung": "ㅇㅅㅋㅇㅈㄱㅈㅎㄱㅇㅇㅅㅁㅈ"
+    },
+    {
       "code": "020710",
       "name": "시공테크",
       "market": "OTHER",
@@ -4097,6 +4111,13 @@
       "market": "KOSPI",
       "yahooSymbol": "023000.KS",
       "chosung": "ㅅㅇㄱㅈ"
+    },
+    {
+      "code": "002300",
+      "name": "이스트엔드",
+      "market": "OTHER",
+      "yahooSymbol": "002300.KS",
+      "chosung": "ㅇㅅㅌㅇㄷ"
     },
     {
       "code": "023150",
@@ -17490,6 +17511,13 @@
       "chosung": "ㅈㅇㅌㅋㅇㅂㅇㅇ"
     },
     {
+      "code": "420610",
+      "name": "인텔리빅스",
+      "market": "OTHER",
+      "yahooSymbol": "420610.KS",
+      "chosung": "ㅇㅌㄹㅂㅅ"
+    },
+    {
       "code": "420770",
       "name": "기가비스",
       "market": "OTHER",
@@ -17642,6 +17670,13 @@
       "market": "KOSPI",
       "yahooSymbol": "439260.KS",
       "chosung": "ㄷㅎㅈㅅ"
+    },
+    {
+      "code": "439270",
+      "name": "크리에이츠",
+      "market": "OTHER",
+      "yahooSymbol": "439270.KS",
+      "chosung": "ㅋㄹㅇㅇㅊ"
     },
     {
       "code": "439580",
