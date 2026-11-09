@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-02T10:13:17.281Z",
+  "updatedAt": "2026-11-09T10:32:13.887Z",
   "source": "data.go.kr",
-  "count": 2720,
+  "count": 2721,
   "items": [
     {
       "code": "900110",
@@ -61,10 +61,10 @@
     },
     {
       "code": "000040",
-      "name": "KR모터스",
+      "name": "다이나맥",
       "market": "KOSPI",
       "yahooSymbol": "000040.KS",
-      "chosung": "ㅁㅌㅅ"
+      "chosung": "ㄷㅇㄴㅁ"
     },
     {
       "code": "000050",
@@ -11597,10 +11597,10 @@
     },
     {
       "code": "148250",
-      "name": "알엔투테크놀로지",
+      "name": "스퀘어텍",
       "market": "OTHER",
       "yahooSymbol": "148250.KS",
-      "chosung": "ㅇㅇㅌㅌㅋㄴㄹㅈ"
+      "chosung": "ㅅㅋㅇㅌ"
     },
     {
       "code": "148780",
@@ -15251,10 +15251,10 @@
     },
     {
       "code": "304840",
-      "name": "피플바이오",
+      "name": "타임X AI",
       "market": "OTHER",
       "yahooSymbol": "304840.KS",
-      "chosung": "ㅍㅍㅂㅇㅇ"
+      "chosung": "ㅌㅇ"
     },
     {
       "code": "305090",
@@ -16417,6 +16417,13 @@
       "market": "OTHER",
       "yahooSymbol": "359090.KS",
       "chosung": "ㅆㅇㅇㄹㅅㅊ"
+    },
+    {
+      "code": "359410",
+      "name": "영광",
+      "market": "OTHER",
+      "yahooSymbol": "359410.KS",
+      "chosung": "ㅇㄱ"
     },
     {
       "code": "360070",
@@ -18442,13 +18449,6 @@
       "chosung": "ㅇㅇㅂ"
     },
     {
-      "code": "475240",
-      "name": "하나32호스팩",
-      "market": "OTHER",
-      "yahooSymbol": "475240.KS",
-      "chosung": "ㅎㄴㅎㅅㅍ"
-    },
-    {
       "code": "475250",
       "name": "하나33호스팩",
       "market": "OTHER",
@@ -18916,6 +18916,13 @@
       "market": "OTHER",
       "yahooSymbol": "495810.KS",
       "chosung": "ㅇㅂㅆ"
+    },
+    {
+      "code": "495910",
+      "name": "이에스티",
+      "market": "OTHER",
+      "yahooSymbol": "495910.KS",
+      "chosung": "ㅇㅇㅅㅌ"
     },
     {
       "code": "496070",
