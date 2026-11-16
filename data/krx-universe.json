@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-09T10:32:13.887Z",
+  "updatedAt": "2026-11-16T10:18:13.638Z",
   "source": "data.go.kr",
-  "count": 2721,
+  "count": 2722,
   "items": [
     {
       "code": "900110",
@@ -18895,6 +18895,13 @@
       "market": "OTHER",
       "yahooSymbol": "493330.KS",
       "chosung": "ㅈㅇㅍㅇㅇ"
+    },
+    {
+      "code": "493410",
+      "name": "넥스아이",
+      "market": "OTHER",
+      "yahooSymbol": "493410.KS",
+      "chosung": "ㄴㅅㅇㅇ"
     },
     {
       "code": "493790",
