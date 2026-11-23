@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-16T10:18:13.638Z",
+  "updatedAt": "2026-11-23T11:27:49.165Z",
   "source": "data.go.kr",
-  "count": 2722,
+  "count": 2723,
   "items": [
     {
       "code": "900110",
@@ -9825,13 +9825,6 @@
       "chosung": "ㅇㅆㄴㅅ"
     },
     {
-      "code": "097780",
-      "name": "에코볼트",
-      "market": "OTHER",
-      "yahooSymbol": "097780.KS",
-      "chosung": "ㅇㅋㅂㅌ"
-    },
-    {
       "code": "097800",
       "name": "윈팩",
       "market": "OTHER",
@@ -12535,10 +12528,10 @@
     },
     {
       "code": "200350",
-      "name": "아티스트스튜디오",
+      "name": "스튜디오쏠쏠",
       "market": "OTHER",
       "yahooSymbol": "200350.KS",
-      "chosung": "ㅇㅌㅅㅌㅅㅌㄷㅇ"
+      "chosung": "ㅅㅌㄷㅇㅆㅆ"
     },
     {
       "code": "200470",
@@ -12682,10 +12675,10 @@
     },
     {
       "code": "206400",
-      "name": "베노티앤알",
+      "name": "아인스팩씨엔에스",
       "market": "OTHER",
       "yahooSymbol": "206400.KS",
-      "chosung": "ㅂㄴㅌㅇㅇ"
+      "chosung": "ㅇㅇㅅㅍㅆㅇㅇㅅ"
     },
     {
       "code": "206560",
@@ -14480,6 +14473,13 @@
       "chosung": "ㄴㅌㄹ"
     },
     {
+      "code": "271160",
+      "name": "하나에어로",
+      "market": "OTHER",
+      "yahooSymbol": "271160.KS",
+      "chosung": "ㅎㄴㅇㅇㄹ"
+    },
+    {
       "code": "271560",
       "name": "오리온",
       "market": "KOSPI",
@@ -16062,6 +16062,13 @@
       "chosung": "ㅇㄴㅈ"
     },
     {
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "market": "OTHER",
+      "yahooSymbol": "345290.KS",
+      "chosung": "ㅇㄱㅇㅇㅋㅇㅇㅆ"
+    },
+    {
       "code": "346010",
       "name": "타이드",
       "market": "OTHER",
@@ -17399,13 +17406,6 @@
       "chosung": "ㅁㅌㄹㅇㅈ"
     },
     {
-      "code": "417310",
-      "name": "코람코더원리츠",
-      "market": "KOSPI",
-      "yahooSymbol": "417310.KS",
-      "chosung": "ㅋㄹㅋㄷㅇㄹㅊ"
-    },
-    {
       "code": "417500",
       "name": "제이아이테크",
       "market": "OTHER",
@@ -18351,6 +18351,13 @@
       "chosung": "ㅇㅇㅂㅈㅇㅅ"
     },
     {
+      "code": "471800",
+      "name": "에이엘로봇",
+      "market": "OTHER",
+      "yahooSymbol": "471800.KS",
+      "chosung": "ㅇㅇㅇㄹㅂ"
+    },
+    {
       "code": "471820",
       "name": "셀로맥스사이언스",
       "market": "OTHER",
@@ -18412,13 +18419,6 @@
       "market": "OTHER",
       "yahooSymbol": "474650.KS",
       "chosung": "ㄹㅋㅅㄹㅅ"
-    },
-    {
-      "code": "474660",
-      "name": "신한제12호스팩",
-      "market": "OTHER",
-      "yahooSymbol": "474660.KS",
-      "chosung": "ㅅㅎㅈㅎㅅㅍ"
     },
     {
       "code": "474930",
@@ -18881,6 +18881,13 @@
       "market": "OTHER",
       "yahooSymbol": "492220.KS",
       "chosung": "ㅈㅎㅅㅍ"
+    },
+    {
+      "code": "493260",
+      "name": "옵토닉스",
+      "market": "OTHER",
+      "yahooSymbol": "493260.KS",
+      "chosung": "ㅇㅌㄴㅅ"
     },
     {
       "code": "493280",
