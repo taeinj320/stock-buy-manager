@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T12:19:30.509Z",
-  "count": 4024,
+  "updatedAt": "2026-12-14T18:11:07.794Z",
+  "count": 4025,
   "items": [
     {
       "corpCode": "00260985",
@@ -5623,11 +5623,6 @@
       "stockCode": "036620"
     },
     {
-      "corpCode": "01583953",
-      "corpName": "티엘엔지니어링",
-      "stockCode": "413300"
-    },
-    {
       "corpCode": "00555740",
       "corpName": "툴코리아",
       "stockCode": "110660"
@@ -7793,11 +7788,6 @@
       "stockCode": "016570"
     },
     {
-      "corpCode": "00409681",
-      "corpName": "아스트",
-      "stockCode": "067390"
-    },
-    {
       "corpCode": "00108490",
       "corpName": "엔피케이",
       "stockCode": "048830"
@@ -7918,11 +7908,6 @@
       "stockCode": "054790"
     },
     {
-      "corpCode": "00587925",
-      "corpName": "모아라이프플러스",
-      "stockCode": "142760"
-    },
-    {
       "corpCode": "00247939",
       "corpName": "씨모스",
       "stockCode": "037600"
@@ -7976,11 +7961,6 @@
       "corpCode": "00857480",
       "corpName": "사람인",
       "stockCode": "143240"
-    },
-    {
-      "corpCode": "00101664",
-      "corpName": "경보제약",
-      "stockCode": "214390"
     },
     {
       "corpCode": "00249034",
@@ -8068,11 +8048,6 @@
       "stockCode": "124560"
     },
     {
-      "corpCode": "00403793",
-      "corpName": "바이브컴퍼니",
-      "stockCode": "301300"
-    },
-    {
       "corpCode": "01113718",
       "corpName": "올릭스",
       "stockCode": "226950"
@@ -8106,11 +8081,6 @@
       "corpCode": "00797364",
       "corpName": "KC코트렐",
       "stockCode": "119650"
-    },
-    {
-      "corpCode": "00130408",
-      "corpName": "서산",
-      "stockCode": "079650"
     },
     {
       "corpCode": "01142400",
@@ -8443,11 +8413,6 @@
       "stockCode": "096250"
     },
     {
-      "corpCode": "00415594",
-      "corpName": "동국S&amp;C",
-      "stockCode": "100130"
-    },
-    {
       "corpCode": "00495086",
       "corpName": "픽셀플러스",
       "stockCode": "087600"
@@ -8546,11 +8511,6 @@
       "corpCode": "00926522",
       "corpName": "테고사이언스",
       "stockCode": "191420"
-    },
-    {
-      "corpCode": "00102618",
-      "corpName": "계양전기",
-      "stockCode": "012200"
     },
     {
       "corpCode": "00297095",
@@ -8918,11 +8878,6 @@
       "stockCode": "368600"
     },
     {
-      "corpCode": "01804476",
-      "corpName": "유안타제16호스팩",
-      "stockCode": "474490"
-    },
-    {
       "corpCode": "00155319",
       "corpName": "POSCO홀딩스",
       "stockCode": "005490"
@@ -8956,11 +8911,6 @@
       "corpCode": "01385050",
       "corpName": "넥스트바이오메디컬",
       "stockCode": "389650"
-    },
-    {
-      "corpCode": "00663669",
-      "corpName": "폴라리스우노",
-      "stockCode": "114630"
     },
     {
       "corpCode": "00385336",
@@ -9983,11 +9933,6 @@
       "stockCode": "099320"
     },
     {
-      "corpCode": "00545734",
-      "corpName": "아미코젠",
-      "stockCode": "092040"
-    },
-    {
       "corpCode": "00560849",
       "corpName": "에스앤디",
       "stockCode": "260970"
@@ -10458,19 +10403,9 @@
       "stockCode": "126730"
     },
     {
-      "corpCode": "01798722",
-      "corpName": "SK증권제12호스팩",
-      "stockCode": "473000"
-    },
-    {
       "corpCode": "00992871",
       "corpName": "종근당",
       "stockCode": "185750"
-    },
-    {
-      "corpCode": "01012066",
-      "corpName": "HK이노엔",
-      "stockCode": "195940"
     },
     {
       "corpCode": "00148832",
@@ -11258,11 +11193,6 @@
       "stockCode": "023960"
     },
     {
-      "corpCode": "00977650",
-      "corpName": "엔케이젠바이오텍코리아",
-      "stockCode": "182400"
-    },
-    {
       "corpCode": "00103635",
       "corpName": "광림",
       "stockCode": "014200"
@@ -11826,11 +11756,6 @@
       "corpCode": "00177320",
       "corpName": "대성미생물",
       "stockCode": "036480"
-    },
-    {
-      "corpCode": "00384887",
-      "corpName": "에이테크솔루션",
-      "stockCode": "071670"
     },
     {
       "corpCode": "00549891",
@@ -12713,11 +12638,6 @@
       "stockCode": "103590"
     },
     {
-      "corpCode": "00972503",
-      "corpName": "일진하이솔루스",
-      "stockCode": "271940"
-    },
-    {
       "corpCode": "01234297",
       "corpName": "미원에스씨",
       "stockCode": "268280"
@@ -13016,11 +12936,6 @@
       "corpCode": "00318662",
       "corpName": "CNT85",
       "stockCode": "056730"
-    },
-    {
-      "corpCode": "00147772",
-      "corpName": "정원엔시스",
-      "stockCode": "045510"
     },
     {
       "corpCode": "01706794",
@@ -13523,11 +13438,6 @@
       "stockCode": "034220"
     },
     {
-      "corpCode": "00367482",
-      "corpName": "빛과전자",
-      "stockCode": "069540"
-    },
-    {
       "corpCode": "00876865",
       "corpName": "네오오토",
       "stockCode": "212560"
@@ -13761,11 +13671,6 @@
       "corpCode": "01738483",
       "corpName": "대신밸런스제16호기업인수목적",
       "stockCode": "457630"
-    },
-    {
-      "corpCode": "01516890",
-      "corpName": "E8",
-      "stockCode": "418620"
     },
     {
       "corpCode": "01307593",
@@ -14388,11 +14293,6 @@
       "stockCode": "028260"
     },
     {
-      "corpCode": "00489243",
-      "corpName": "동아엘텍",
-      "stockCode": "088130"
-    },
-    {
       "corpCode": "00165413",
       "corpName": "롯데케미칼",
       "stockCode": "011170"
@@ -14491,11 +14391,6 @@
       "corpCode": "00301422",
       "corpName": "스모트로닉",
       "stockCode": "066590"
-    },
-    {
-      "corpCode": "00198697",
-      "corpName": "일진디스플",
-      "stockCode": "020760"
     },
     {
       "corpCode": "00220613",
@@ -14688,11 +14583,6 @@
       "stockCode": "014680"
     },
     {
-      "corpCode": "01375822",
-      "corpName": "에이프릴바이오",
-      "stockCode": "397030"
-    },
-    {
       "corpCode": "00475718",
       "corpName": "이엠앤아이",
       "stockCode": "083470"
@@ -14843,11 +14733,6 @@
       "stockCode": "250000"
     },
     {
-      "corpCode": "01210066",
-      "corpName": "리파인",
-      "stockCode": "377450"
-    },
-    {
       "corpCode": "01222867",
       "corpName": "제테마",
       "stockCode": "216080"
@@ -14936,11 +14821,6 @@
       "corpCode": "01435489",
       "corpName": "범한퓨얼셀",
       "stockCode": "382900"
-    },
-    {
-      "corpCode": "01437858",
-      "corpName": "진시스템",
-      "stockCode": "363250"
     },
     {
       "corpCode": "01462605",
@@ -15443,11 +15323,6 @@
       "stockCode": "287840"
     },
     {
-      "corpCode": "00583442",
-      "corpName": "노루페인트",
-      "stockCode": "090350"
-    },
-    {
       "corpCode": "01455492",
       "corpName": "데이원컴퍼니",
       "stockCode": "373160"
@@ -15491,11 +15366,6 @@
       "corpCode": "00131197",
       "corpName": "서원",
       "stockCode": "021050"
-    },
-    {
-      "corpCode": "00249502",
-      "corpName": "골드앤에스",
-      "stockCode": "035290"
     },
     {
       "corpCode": "00135050",
@@ -16458,11 +16328,6 @@
       "stockCode": "044340"
     },
     {
-      "corpCode": "01118643",
-      "corpName": "솔루믹스",
-      "stockCode": "238500"
-    },
-    {
       "corpCode": "01332137",
       "corpName": "노보믹스",
       "stockCode": "283100"
@@ -17423,11 +17288,6 @@
       "stockCode": "078860"
     },
     {
-      "corpCode": "01207716",
-      "corpName": "앱코",
-      "stockCode": "129890"
-    },
-    {
       "corpCode": "00369213",
       "corpName": "폴라리스AI",
       "stockCode": "039980"
@@ -17501,11 +17361,6 @@
       "corpCode": "00980043",
       "corpName": "비큐AI",
       "stockCode": "148780"
-    },
-    {
-      "corpCode": "01071041",
-      "corpName": "CJ 바이오사이언스",
-      "stockCode": "311690"
     },
     {
       "corpCode": "00876166",
@@ -17653,6 +17508,11 @@
       "stockCode": "493410"
     },
     {
+      "corpCode": "00415594",
+      "corpName": "동국S&amp;C",
+      "stockCode": "100130"
+    },
+    {
       "corpCode": "01956751",
       "corpName": "래블업",
       "stockCode": "001470"
@@ -17681,6 +17541,21 @@
       "corpCode": "00571483",
       "corpName": "오이솔루션",
       "stockCode": "138080"
+    },
+    {
+      "corpCode": "00101664",
+      "corpName": "경보제약",
+      "stockCode": "214390"
+    },
+    {
+      "corpCode": "00130408",
+      "corpName": "서산",
+      "stockCode": "079650"
+    },
+    {
+      "corpCode": "01118643",
+      "corpName": "솔루믹스",
+      "stockCode": "238500"
     },
     {
       "corpCode": "00107066",
@@ -17723,6 +17598,11 @@
       "stockCode": "002000"
     },
     {
+      "corpCode": "01437858",
+      "corpName": "진시스템",
+      "stockCode": "363250"
+    },
+    {
       "corpCode": "00683007",
       "corpName": "퀀텀레일",
       "stockCode": "070300"
@@ -17746,11 +17626,6 @@
       "corpCode": "00825959",
       "corpName": "하이비젼시스템",
       "stockCode": "126700"
-    },
-    {
-      "corpCode": "01042429",
-      "corpName": "원",
-      "stockCode": "205500"
     },
     {
       "corpCode": "01705573",
@@ -17813,6 +17688,11 @@
       "stockCode": "291650"
     },
     {
+      "corpCode": "00198697",
+      "corpName": "일진디스플",
+      "stockCode": "020760"
+    },
+    {
       "corpCode": "00113535",
       "corpName": "대한해운",
       "stockCode": "005880"
@@ -17821,6 +17701,51 @@
       "corpCode": "00230814",
       "corpName": "휴림에이텍",
       "stockCode": "078590"
+    },
+    {
+      "corpCode": "00102618",
+      "corpName": "계양전기",
+      "stockCode": "012200"
+    },
+    {
+      "corpCode": "00137915",
+      "corpName": "엠엑스로보틱스",
+      "stockCode": "007820"
+    },
+    {
+      "corpCode": "02042949",
+      "corpName": "한화머시너리앤서비스홀딩스",
+      "stockCode": "002200"
+    },
+    {
+      "corpCode": "00356839",
+      "corpName": "중앙오션",
+      "stockCode": "054180"
+    },
+    {
+      "corpCode": "00545734",
+      "corpName": "아미코젠",
+      "stockCode": "092040"
+    },
+    {
+      "corpCode": "01042429",
+      "corpName": "원",
+      "stockCode": "205500"
+    },
+    {
+      "corpCode": "01187148",
+      "corpName": "원익에이치앤엑스",
+      "stockCode": "263700"
+    },
+    {
+      "corpCode": "01516890",
+      "corpName": "E8",
+      "stockCode": "418620"
+    },
+    {
+      "corpCode": "01795859",
+      "corpName": "엔키화이트햇",
+      "stockCode": "000910"
     },
     {
       "corpCode": "00118026",
@@ -17836,6 +17761,11 @@
       "corpCode": "00525934",
       "corpName": "LX세미콘",
       "stockCode": "108320"
+    },
+    {
+      "corpCode": "01381805",
+      "corpName": "아로마티카",
+      "stockCode": "000150"
     },
     {
       "corpCode": "00276083",
@@ -17911,11 +17841,6 @@
       "corpCode": "00219574",
       "corpName": "코스맥스비티아이",
       "stockCode": "044820"
-    },
-    {
-      "corpCode": "00356839",
-      "corpName": "메디콕스",
-      "stockCode": "054180"
     },
     {
       "corpCode": "01098792",
@@ -18061,11 +17986,6 @@
       "corpCode": "00136864",
       "corpName": "신원",
       "stockCode": "009270"
-    },
-    {
-      "corpCode": "01381805",
-      "corpName": "아로마티카",
-      "stockCode": "000150"
     },
     {
       "corpCode": "00269940",
@@ -18348,11 +18268,6 @@
       "stockCode": "107640"
     },
     {
-      "corpCode": "01116502",
-      "corpName": "아티스트컴퍼니",
-      "stockCode": "321820"
-    },
-    {
       "corpCode": "01267222",
       "corpName": "에피소드컴퍼니",
       "stockCode": "317530"
@@ -18421,6 +18336,11 @@
       "corpCode": "00396925",
       "corpName": "엠로",
       "stockCode": "058970"
+    },
+    {
+      "corpCode": "01029394",
+      "corpName": "에코마케팅",
+      "stockCode": "230360"
     },
     {
       "corpCode": "00117708",
@@ -18748,16 +18668,6 @@
       "stockCode": "091810"
     },
     {
-      "corpCode": "02042949",
-      "corpName": "한화머시너리앤서비스홀딩스",
-      "stockCode": "002200"
-    },
-    {
-      "corpCode": "01835829",
-      "corpName": "바로팜",
-      "stockCode": "001530"
-    },
-    {
       "corpCode": "00104120",
       "corpName": "광진실업",
       "stockCode": "026910"
@@ -18888,14 +18798,14 @@
       "stockCode": "000370"
     },
     {
+      "corpCode": "00875307",
+      "corpName": "야스",
+      "stockCode": "255440"
+    },
+    {
       "corpCode": "00608699",
       "corpName": "엔키AX",
       "stockCode": "134580"
-    },
-    {
-      "corpCode": "01075126",
-      "corpName": "한국첨단솔루션",
-      "stockCode": "223310"
     },
     {
       "corpCode": "00522007",
@@ -18928,9 +18838,29 @@
       "stockCode": "382840"
     },
     {
+      "corpCode": "01835829",
+      "corpName": "바로팜",
+      "stockCode": "001530"
+    },
+    {
+      "corpCode": "01116502",
+      "corpName": "아티스트컴퍼니",
+      "stockCode": "321820"
+    },
+    {
       "corpCode": "01802928",
       "corpName": "코스모로보틱스",
       "stockCode": "439960"
+    },
+    {
+      "corpCode": "00367482",
+      "corpName": "빛과전자",
+      "stockCode": "069540"
+    },
+    {
+      "corpCode": "00384887",
+      "corpName": "에이테크솔루션",
+      "stockCode": "071670"
     },
     {
       "corpCode": "00163761",
@@ -18951,6 +18881,11 @@
       "corpCode": "01138364",
       "corpName": "더핑크퐁컴퍼니",
       "stockCode": "403850"
+    },
+    {
+      "corpCode": "01267967",
+      "corpName": "마이크로디지탈",
+      "stockCode": "305090"
     },
     {
       "corpCode": "00258421",
@@ -18981,11 +18916,6 @@
       "corpCode": "01136348",
       "corpName": "나무AX",
       "stockCode": "242040"
-    },
-    {
-      "corpCode": "00137915",
-      "corpName": "엠엑스로보틱스",
-      "stockCode": "007820"
     },
     {
       "corpCode": "00126487",
@@ -19088,6 +19018,16 @@
       "stockCode": "225650"
     },
     {
+      "corpCode": "00663669",
+      "corpName": "폴라리스우노",
+      "stockCode": "114630"
+    },
+    {
+      "corpCode": "01012066",
+      "corpName": "HK이노엔",
+      "stockCode": "195940"
+    },
+    {
       "corpCode": "00122825",
       "corpName": "프리티",
       "stockCode": "006490"
@@ -19116,6 +19056,26 @@
       "corpCode": "01130885",
       "corpName": "바이오인프라생명과학",
       "stockCode": "266470"
+    },
+    {
+      "corpCode": "01798722",
+      "corpName": "에스케이증권제12호기업인수목적",
+      "stockCode": "473000"
+    },
+    {
+      "corpCode": "01804476",
+      "corpName": "유안타제16호기업인수목적",
+      "stockCode": "474490"
+    },
+    {
+      "corpCode": "00409681",
+      "corpName": "아스트",
+      "stockCode": "067390"
+    },
+    {
+      "corpCode": "00977650",
+      "corpName": "엔케이젠바이오텍코리아",
+      "stockCode": "182400"
     },
     {
       "corpCode": "00113492",
@@ -19383,9 +19343,19 @@
       "stockCode": "007720"
     },
     {
-      "corpCode": "01187148",
-      "corpName": "케어랩스",
-      "stockCode": "263700"
+      "corpCode": "00489243",
+      "corpName": "동아엘텍",
+      "stockCode": "088130"
+    },
+    {
+      "corpCode": "01060735",
+      "corpName": "로지스몬",
+      "stockCode": "223220"
+    },
+    {
+      "corpCode": "01375822",
+      "corpName": "에이프릴바이오",
+      "stockCode": "397030"
     },
     {
       "corpCode": "01364297",
@@ -19403,6 +19373,36 @@
       "stockCode": "034230"
     },
     {
+      "corpCode": "00147772",
+      "corpName": "정원엔시스",
+      "stockCode": "045510"
+    },
+    {
+      "corpCode": "01583953",
+      "corpName": "티엘엔지니어링",
+      "stockCode": "413300"
+    },
+    {
+      "corpCode": "01071041",
+      "corpName": "CJ 바이오사이언스",
+      "stockCode": "311690"
+    },
+    {
+      "corpCode": "01075126",
+      "corpName": "한국첨단솔루션",
+      "stockCode": "223310"
+    },
+    {
+      "corpCode": "00583442",
+      "corpName": "노루페인트",
+      "stockCode": "090350"
+    },
+    {
+      "corpCode": "00403793",
+      "corpName": "바이브컴퍼니",
+      "stockCode": "301300"
+    },
+    {
       "corpCode": "01315042",
       "corpName": "시선AI",
       "stockCode": "340810"
@@ -19416,6 +19416,11 @@
       "corpCode": "00124540",
       "corpName": "대우건설",
       "stockCode": "047040"
+    },
+    {
+      "corpCode": "01210066",
+      "corpName": "리파인",
+      "stockCode": "377450"
     },
     {
       "corpCode": "00261285",
@@ -19451,11 +19456,6 @@
       "corpCode": "00657224",
       "corpName": "아이스크림미디어",
       "stockCode": "461300"
-    },
-    {
-      "corpCode": "00875307",
-      "corpName": "야스",
-      "stockCode": "255440"
     },
     {
       "corpCode": "01588897",
@@ -19703,11 +19703,6 @@
       "stockCode": "078160"
     },
     {
-      "corpCode": "01267967",
-      "corpName": "마이크로디지탈",
-      "stockCode": "305090"
-    },
-    {
       "corpCode": "01965157",
       "corpName": "한화플러스제6호스팩",
       "stockCode": "001270"
@@ -19716,6 +19711,11 @@
       "corpCode": "01649408",
       "corpName": "인텔리빅스",
       "stockCode": "420610"
+    },
+    {
+      "corpCode": "01207716",
+      "corpName": "앱코",
+      "stockCode": "129890"
     },
     {
       "corpCode": "00149804",
@@ -19776,11 +19776,6 @@
       "corpCode": "01307335",
       "corpName": "나인앤컴퍼니",
       "stockCode": "366030"
-    },
-    {
-      "corpCode": "01029394",
-      "corpName": "에코마케팅",
-      "stockCode": "230360"
     },
     {
       "corpCode": "01987779",
@@ -19943,11 +19938,6 @@
       "stockCode": "086520"
     },
     {
-      "corpCode": "01060735",
-      "corpName": "로지스몬",
-      "stockCode": "223220"
-    },
-    {
       "corpCode": "00160010",
       "corpName": "한국큐빅",
       "stockCode": "021650"
@@ -20018,6 +20008,16 @@
       "stockCode": "222420"
     },
     {
+      "corpCode": "00587925",
+      "corpName": "모아라이프플러스",
+      "stockCode": "142760"
+    },
+    {
+      "corpCode": "00249502",
+      "corpName": "골드앤에스",
+      "stockCode": "035290"
+    },
+    {
       "corpCode": "00803425",
       "corpName": "코리아에프티",
       "stockCode": "123410"
@@ -20051,6 +20051,11 @@
       "corpCode": "01728167",
       "corpName": "아이지넷",
       "stockCode": "462980"
+    },
+    {
+      "corpCode": "00972503",
+      "corpName": "일진하이솔루스",
+      "stockCode": "271940"
     },
     {
       "corpCode": "00112022",
